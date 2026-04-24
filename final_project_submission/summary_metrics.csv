@@ -1,0 +1,10 @@
+dataset,task,model,best_params,cv_best_score,accuracy,precision_weighted,recall_weighted,f1_weighted,roc_auc,mae,rmse,r2
+Breast Cancer Wisconsin Diagnostic,classification,Logistic Regression,"{""model__C"": 1}",0.9801483200286247,0.9824561403508771,0.9824561403508771,0.9824561403508771,0.9824561403508771,0.9953703703703703,,,
+Breast Cancer Wisconsin Diagnostic,classification,k-Nearest Neighbors,"{""model__n_neighbors"": 7, ""model__weights"": ""uniform""}",0.9712871566982975,0.9736842105263158,0.9747368421052632,0.9736842105263158,0.9734654095556351,0.9884259259259259,,,
+Breast Cancer Wisconsin Diagnostic,classification,Decision Tree,"{""model__max_depth"": 5, ""model__min_samples_leaf"": 5}",0.935677964476308,0.9210526315789473,0.9215784301894598,0.9210526315789473,0.9212409881140532,0.9368386243386244,,,
+Wine Recognition,classification,Logistic Regression,"{""model__C"": 0.1}",0.993183408295852,1.0,1.0,1.0,1.0,1.0,,,
+Wine Recognition,classification,k-Nearest Neighbors,"{""model__n_neighbors"": 11, ""model__weights"": ""uniform""}",0.9717338296480117,1.0,1.0,1.0,1.0,1.0,,,
+Wine Recognition,classification,Decision Tree,"{""model__max_depth"": 3, ""model__min_samples_leaf"": 2}",0.9303175042515373,1.0,1.0,1.0,1.0,1.0,,,
+Diabetes Progression,regression,Ridge Regression,"{""model__alpha"": 10}",-55.864483875531185,,,,,,42.856825247800614,53.6262875688952,0.45721095677808465
+Diabetes Progression,regression,k-Nearest Neighbors Regressor,"{""model__n_neighbors"": 15, ""model__weights"": ""distance""}",-58.93834725211317,,,,,,44.57651630522273,54.646316443182634,0.4363657285496688
+Diabetes Progression,regression,Decision Tree Regressor,"{""model__max_depth"": 3, ""model__min_samples_leaf"": 5}",-64.29480147330064,,,,,,45.18130783437863,55.62820579821017,0.4159289074356103
